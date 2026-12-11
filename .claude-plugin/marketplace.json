@@ -1,0 +1,14 @@
+{
+  "name": "copy-paste-ghost-marketplace",
+  "owner": {
+    "name": "Himanshu Tripathi"
+  },
+  "plugins": [
+    {
+      "name": "copy-paste-ghost",
+      "source": "./",
+      "description": "Copy-Paste Ghost: Some notes have been haunting the chart for years.",
+      "version": "0.1.0"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "copy-paste-ghost",
+  "version": "0.1.0",
+  "description": "Copy-Paste Ghost: Some notes have been haunting the chart for years.",
+  "author": {
+    "name": "Himanshu Tripathi"
+  },
+  "license": "MIT",
+  "skills": [
+    "./skills/ghost"
+  ]
+}

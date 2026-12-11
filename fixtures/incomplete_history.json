@@ -1,0 +1,16 @@
+{
+  "tenant_id": "hosp-cdi-01",
+  "subject_id": "synth-patient-502",
+  "policy_version": "lineage-v1",
+  "feed_current": false,
+  "scope_complete": false,
+  "notes": [
+    {
+      "id": "NOTE-9",
+      "date": "2026-12-10",
+      "segments": [
+        "Post-op day 2; pain controlled."
+      ]
+    }
+  ]
+}

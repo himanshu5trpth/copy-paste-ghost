@@ -1,0 +1,25 @@
+{
+  "tenant_id": "hosp-cdi-01",
+  "subject_id": "synth-patient-501",
+  "policy_version": "lineage-v1",
+  "feed_current": true,
+  "scope_complete": true,
+  "notes": [
+    {
+      "id": "NOTE-1",
+      "date": "2026-11-01",
+      "segments": [
+        "Past surgical history: appendectomy in 2014.",
+        "Started IV ceftriaxone yesterday for fever."
+      ]
+    },
+    {
+      "id": "NOTE-5",
+      "date": "2026-12-08",
+      "segments": [
+        "Past surgical history: appendectomy in 2014.",
+        "Started IV ceftriaxone yesterday for fever."
+      ]
+    }
+  ]
+}
